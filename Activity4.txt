@@ -1,0 +1,27 @@
+int button = 2;
+int led = 13;      // External LED or built-in LED
+int count = 0;
+
+void setup() {
+  pinMode(button, INPUT_PULLUP);
+  pinMode(led, OUTPUT);
+
+  Serial.begin(9600);
+}
+
+void loop() {
+  if (digitalRead(button) == LOW) {
+    count++;
+
+    digitalWrite(led, HIGH);      // LED ON
+
+    Serial.print("Button Presses: ");
+    Serial.println(count);
+
+    delay(200);                   // Debounce
+
+    while (digitalRead(button) == LOW);  // Wait until button released
+
+    digitalWrite(led, LOW);       // LED OFF
+  }
+}

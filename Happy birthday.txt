@@ -1,0 +1,97 @@
+// Passive Buzzer connected to Pin 8
+const int buzzer = 8;
+
+// Notes (Frequency in Hz)
+#define C4 262
+#define D4 294
+#define E4 330
+#define F4 349
+#define G4 392
+#define A4 440
+#define Bb4 466
+#define C5 523
+
+void setup() {
+}
+
+void loop() {
+  // Happy Birthday Melody
+
+  tone(buzzer, C4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, C4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, D4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, C4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, F4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, E4); delay(1000);
+  noTone(buzzer); delay(200);
+
+  tone(buzzer, C4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, C4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, D4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, C4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, G4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, F4); delay(1000);
+  noTone(buzzer); delay(200);
+
+  tone(buzzer, C4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, C4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, C5); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, A4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, F4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, E4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, D4); delay(1000);
+  noTone(buzzer); delay(200);
+
+  tone(buzzer, Bb4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, Bb4); delay(250);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, A4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, F4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, G4); delay(500);
+  noTone(buzzer); delay(50);
+
+  tone(buzzer, F4); delay(1200);
+  noTone(buzzer);
+
+  // Play only once
+  while (true);
+}

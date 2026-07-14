@@ -1,0 +1,14 @@
+void setup() {
+  // Tell the Arduino that Pin 8 is sending power OUT to the buzzer
+  pinMode(8, OUTPUT);
+}
+
+void loop() {
+  // 1. Turn Pin 8 ON (makes a click or sound)
+  digitalWrite(8, HIGH);
+  delay(1000); // Wait for 1 second
+
+  // 2. Turn Pin 8 OFF (silence)
+  digitalWrite(8, LOW);
+  delay(1000); // Wait for 1 second
+}

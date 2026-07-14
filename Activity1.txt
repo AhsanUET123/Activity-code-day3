@@ -1,0 +1,17 @@
+// 1. Tell the Arduino where the LED is plugged in
+int LED = 13; 
+
+void setup() {
+  // 2. Set up the pin as an OUTPUT (a helper that sends power out)
+  pinMode(LED, OUTPUT); 
+}
+
+void loop() {
+  // 3. Turn the LED ON!
+  digitalWrite(LED, HIGH);   
+  delay(1000); // Wait for 1 second (1000 milliseconds)
+
+  // 4. Turn the LED OFF!
+  digitalWrite(LED, LOW);    
+  delay(1000); // Wait for 1 second
+}
