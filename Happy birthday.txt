@@ -92,6 +92,6 @@ void loop() {
   tone(buzzer, F4); delay(1200);
   noTone(buzzer);
 
-  // Play only once
-  while (true);
+  // Small pause before repeating
+  delay(1000);
 }
